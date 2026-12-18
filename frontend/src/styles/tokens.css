@@ -1,0 +1,46 @@
+:root {
+  /* Ink surfaces */
+  --ink-950: #090b0e;
+  --ink-900: #0e1116;
+  --ink-850: #141820;
+  --ink-800: #1b202b;
+  --ink-750: #232a38;
+
+  /* Warm paper typography */
+  --paper-100: #f2ede4;
+  --paper-200: #dcd4c6;
+  --paper-300: #b2a999;
+  --paper-500: #777064;
+
+  /* Single signal colour: Amber */
+  --amber-300: #fcd34d;
+  --amber-400: #fbbf24;
+  --amber-500: #f59e0b;
+  --amber-600: #d97706;
+  --amber-glow: rgba(245, 158, 11, 0.14);
+  --amber-border: rgba(245, 158, 11, 0.38);
+
+  /* Restrained semantic tones */
+  --sage-400: #6ee7b7;
+  --sage-soft: rgba(110, 231, 183, 0.11);
+  --sage-border: rgba(110, 231, 183, 0.32);
+
+  --coral-400: #fb7185;
+  --coral-soft: rgba(251, 113, 133, 0.12);
+  --coral-border: rgba(251, 113, 133, 0.34);
+
+  /* Borders & dividers */
+  --border-subtle: rgba(242, 237, 228, 0.08);
+  --border-strong: rgba(242, 237, 228, 0.17);
+
+  /* Typography */
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & transitions */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --ease-echo: cubic-bezier(0.22, 1, 0.36, 1);
+}

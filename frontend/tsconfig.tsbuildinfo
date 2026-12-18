@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/client.ts","./src/components/briefingpanel.tsx","./src/components/conversationstage.tsx","./src/components/memoryconstellation.tsx","./src/components/topbar.tsx","./src/types/echodesk.ts"],"version":"5.9.3"}
